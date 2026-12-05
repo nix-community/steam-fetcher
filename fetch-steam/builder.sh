@@ -26,6 +26,13 @@ if [ -n "$filelist" ]; then
 	args+=(-filelist "$filelist")
 fi
 
+if [ -n "$STEAM_PASSWORD" ]; then
+	args+=(-password "$STEAM_PASSWORD" -remember-password)
+fi
+if [ -n "$STEAM_USERNAME" ]; then
+	args+=(-username "$STEAM_USERNAME")
+fi
+
 DepotDownloader \
 	"${args[@]}" \
 	-dir "${out:?}"
