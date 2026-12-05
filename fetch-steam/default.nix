@@ -35,4 +35,6 @@ in
     outputHash = hash;
     outputHashAlgo = "sha256";
     outputHashMode = "recursive";
+
+    impureEnvVars = ["STEAM_USERNAME" "STEAM_PASSWORD"];
   }
